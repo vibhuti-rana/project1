@@ -1,0 +1,18 @@
+header {
+  .top-header {
+    background-color: #088F33;
+
+    .logo {
+      border: 5px solid $secondary-color;
+      position: absolute;
+      top: 0;
+      width: 150px;
+      height: fit-content;
+      border-top: none;
+      z-index: 1;
+    }
+
+  }
+
+
+}

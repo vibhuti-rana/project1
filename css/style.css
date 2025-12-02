@@ -1,0 +1,55 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.custom-btn {
+  background-color: orange;
+  padding: 10px 20px;
+  color: white;
+}
+.custom-btn:hover {
+  background-color: #088F33;
+}
+
+header .top-header {
+  background-color: #088F33;
+}
+header .top-header .logo {
+  border: 5px solid orange;
+  position: absolute;
+  top: 0;
+  width: 150px;
+  height: -moz-fit-content;
+  height: fit-content;
+  border-top: none;
+  z-index: 1;
+}
+
+.banner-section .carousel-item img {
+  height: 80vh;
+}
+.banner-section .carousel-item .carousel-caption {
+  right: 10%;
+  text-align: right;
+  bottom: 50%;
+  transform: translateY(50%);
+}/*# sourceMappingURL=style.css.map */
